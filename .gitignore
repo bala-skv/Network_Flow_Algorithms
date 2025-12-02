@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*.egg-info/
+
+# Large test files
+bottleneck_tests
+mixed_sparse_tests
+very_sparse_tests
+dense_tests
+
+# Results
+*.csv
+*.png
